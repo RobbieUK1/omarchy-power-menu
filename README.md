@@ -1,5 +1,11 @@
 # Power Menu
 
+## ⚡ One-line install
+
+```sh
+omarchy plugin add https://github.com/RobbieUK1/omarchy-power-menu.git --enable
+```
+
 A power button in the Omarchy shell bar that opens a dropdown of session
 actions, instead of making you hunt through a menu for Lock or Reboot.
 
